@@ -162,6 +162,12 @@ The generated timetable file is created when the application successfully export
 - CSV timetable export.
 - Automated test results.
 
+## Presentation
+
+This presentation explains the problem statement, the architecture of the system, its features, algorithm, implementation and testing
+
+[View Study Schedule Optimizer Presentation (PDF)](docs/Study_Schedule_Optimizer_Presentation.pdf)
+
 ## Future Improvements
 
 - A graphical user interface.
@@ -169,6 +175,33 @@ The generated timetable file is created when the application successfully export
 - Integration with calendar applications.
 - Personalised study recommendations.
 - A database for persistent student records.
+
+## Repeatable Demo
+
+Steps tp follow to demonstrate the project with the supplied sample data.
+
+1. Open the project folder in your terminal.
+2. Install the required dependencies:
+
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+
+3. Start the application:
+
+   ```bash
+   python src/main.py
+   ```
+
+4. Select option `1` to view registered subjects.
+5. Select option `2` to view available study periods.
+6. Select option `4` to view adaptive subject priority rankings.
+7. Select option `3` to generate the study timetable.
+8. Review the generated timetable and its validation result.
+9. Open `data/generated_timetable.csv` to inspect the exported timetable and any unallocated study hours.
+10. Select option `5` to exit the application.
+
+To repeat the demonstration, use the original sample CSV files in the `data` directory.
 
 ---
 
