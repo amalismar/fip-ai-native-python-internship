@@ -1,0 +1,5 @@
+subject_id,subject_name,priority,weekly_hours,confidence_score
+1,Mathematics,High,5,2
+2,Computer Studies,High,4,3
+3,Biology,Medium,3,4
+4,English,Low,2,5
